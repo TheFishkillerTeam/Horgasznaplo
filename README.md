@@ -1,4 +1,4 @@
-# Horgásznapló – 9.1
+# Horgásznapló – 9.2
 
 Baráti társaság horgászfogásainak nyilvántartása – telepíthető webes app (PWA) Android és iPhone telefonra.
 

@@ -1,6 +1,6 @@
 // Horgásznapló – service worker: az app offline is elindul.
 // Új verzió feltöltésekor a CACHE_VERSION számát növeld meg!
-const CACHE_VERSION = "horgasznaplo-v26";
+const CACHE_VERSION = "horgasznaplo-v27";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -21,10 +21,10 @@ const APP_SHELL = [
   "./config.js",
   "./supabase.js",
   "./manifest.webmanifest",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png",
-  "./icons/apple-touch-icon-180.png",
+  "./icons/icon-192-v2.png",
+  "./icons/icon-512-v2.png",
+  "./icons/icon-maskable-512-v2.png",
+  "./icons/apple-touch-icon-180-v2.png",
   "./vendor/leaflet/leaflet.js",
   "./vendor/leaflet/leaflet.css",
   "./vendor/leaflet/images/marker-icon.png",
@@ -87,8 +87,8 @@ self.addEventListener("push", (event) => {
   try { d = event.data ? event.data.json() : {}; } catch (_) { d = { title: "TFT Horgásznapló", body: event.data ? event.data.text() : "" }; }
   const opts = {
     body: d.body || "",
-    icon: "icons/icon-192.png",
-    badge: "icons/icon-192.png",
+    icon: "icons/icon-192-v2.png",
+    badge: "icons/icon-192-v2.png",
     tag: d.tag || undefined,
     renotify: !!d.tag,
     data: { url: d.url || "./" }
